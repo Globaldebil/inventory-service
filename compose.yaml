@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    container_name: inventory_db
+    environment:
+      - 'POSTGRES_DB=inventory'
+      - 'POSTGRES_PASSWORD=admin'
+      - 'POSTGRES_USER=amin'
+    ports:
+      - '5435:5432'
